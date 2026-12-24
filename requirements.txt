@@ -1,0 +1,3 @@
+# Python 3.11 or 3.12 recommended on Windows.
+numpy>=1.24,<3
+scikit-learn>=1.3,<2
